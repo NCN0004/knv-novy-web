@@ -1,5 +1,5 @@
 {
- "version": "0.9.47",
- "package": "https://github.com/NCN0004/knv-novy-web/archive/9cbfe629f60dbb819ad26baccf9c8afd0a4e175f.zip",
- "notes": "Prievidza: pridaný vystavovateľ ISIC"
+ "version": "0.9.48",
+ "package": "https://github.com/NCN0004/knv-novy-web/archive/421b89fc420fd75cdbcc92fd7c162e1c33e1f2cf.zip",
+ "notes": "Bezpečnosť formulárov: kontrola pôvodu a reklamného obsahu"
 }
