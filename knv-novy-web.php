@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Kam na vysokú – nový web
  * Description: Nový dizajn kamnavysoku.sk (Roadshow 2026/27). Pri aktivácii vytvorí nové stránky ako KONCEPTY (verejne sa nič nezmení) a zobrazuje ich z HTML šablón v tomto plugine. Prehľad nájdete v Nástroje → Nový web KNV.
- * Version: 0.9.47
+ * Version: 0.9.48
  * Author: Národné kariérne centrum
  * Requires at least: 6.0
  * Requires PHP: 7.4
@@ -10,7 +10,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'KNV_VERSION', '0.9.47' );
+define( 'KNV_VERSION', '0.9.48' );
 define( 'KNV_MAIL', 'lucia@nakac.sk' );
 define( 'KNV_GFORM', 'https://docs.google.com/forms/d/e/1FAIpQLSdEnEkV_r_lhc0yhIEHDeDRpybGUetH_nlA_8z3FoB6tVuUaw/viewform' );
 define( 'KNV_DIR', plugin_dir_path( __FILE__ ) );
@@ -209,6 +209,15 @@ function knv_handle_form() {
 		$lines[] = $label . ': ' . $value;
 	}
 	if ( ! $lines ) { wp_send_json_error( 'empty', 400 ); }
+	// Bezpečnosť (30. 11. 2026): odoslanie musí prísť z nášho webu a bez reklamného obsahu.
+	$ref = wp_parse_url( (string) ( $_SERVER['HTTP_ORIGIN'] ?? wp_get_referer() ), PHP_URL_HOST );
+	if ( ! $ref || ! preg_match( '/(^|\.)kamnavysoku\.sk$/', $ref ) ) { wp_send_json_success(); }
+	$all = implode( ' ', $lines );
+	if ( preg_match_all( '~https?://|www\.~i', $all ) > 1
+		|| preg_match( '/[\x{0400}-\x{04FF}\x{4E00}-\x{9FFF}\x{0600}-\x{06FF}]/u', $all )
+		|| preg_match( '/\b(promo ?code|bitcoin|crypto|casino|viagra|backlinks?|seo services|guest post)\b|\$\d{3,}/iu', $all ) ) {
+		wp_send_json_success(); // robotovi nepovieme, že sme ho odhalili
+	}
 	$titles  = array( 'Chcem-vystavovat' => 'Záujem o vystavovanie', 'Kontakt' => 'Správa z kontaktného formulára', 'Casopis' => 'Objednávka časopisu', 'Pytaj-sa' => 'Otázka pre študentov', 'Main' => 'Prihlásenie na newsletter', 'Rady' => 'Prihlásenie na newsletter' );
 	$subject = '[kamnavysoku.sk] ' . ( isset( $titles[ $page ] ) ? $titles[ $page ] : 'Formulár ' . $page );
 	$body    = implode( "\n", $lines ) . "\n\n---\nStránka: " . $url . "\nOdoslané: " . wp_date( 'j. n. Y H:i' );
