@@ -150,6 +150,25 @@ function knv_seo_head( $knv, $is_draft, $post_cfg = null ) {
 			foreach ( $ps[1] as $p ) { $p = trim( wp_strip_all_tags( $p ) ); if ( mb_strlen( $p ) >= 80 ) { $first = $p; break; } }
 		}
 		$desc  = $rd ? $rd : ( $post_cfg['lead'] ? $post_cfg['lead'] : ( $first ? $first : wp_strip_all_tags( $post_cfg['html'] ) ) );
+		// Popis pre vyhľadávače: bez holých odkazov a nie príliš krátky (Bing/Google odporúčajú cca 120 – 160 znakov).
+		$slug  = (string) get_post_field( 'post_name', $pid );
+		$own   = array(
+			'vyslo-nove-cislo-casopisu-kam-po-strednej-9-2026'   => 'Vyšlo septembrové číslo časopisu Kam po strednej 9/2026 pre maturantov a výchovných poradcov. Prehľad vysokých škôl, prijímačky a štipendiá. Čítaj online.',
+			'vychadza-januarove-cislo-casopisu-kam-po-strednej' => 'Januárové číslo časopisu Kam po strednej 01/2026: prehľad vysokých škôl, prijímačky, štipendiá a príbehy študentov. Prelistuj si ho online.',
+			'vyslo-nove-cislo-casopisu-kam-po-strednej-04-2026' => 'Aprílové číslo časopisu Kam po strednej 04/2026 pre maturantov a výchovných poradcov. Vysoké školy, prijímačky a štipendiá. Prelistuj si ho online.',
+			'centrum-poradenstva-a-prevencie'                   => 'Centrá poradenstva a prevencie pomáhajú študentom s výberom vysokej školy a povolania. Ako nájsť centrum vo svojom okrese a s čím ti poradia.',
+		);
+		if ( ! $rd && isset( $own[ $slug ] ) ) {
+			$desc = $own[ $slug ];
+		} elseif ( ! $rd ) {
+			$desc = trim( preg_replace( '/\s+/u', ' ', preg_replace( '#https?://\S+#u', '', $desc ) ) );
+			if ( mb_strlen( $desc ) < 110 ) {
+				$desc = rtrim( $post_cfg['title'], ' .!?' ) . '. ' . $desc;
+			}
+			if ( mb_strlen( $desc ) < 110 ) {
+				$desc = rtrim( $desc ) . ' Viac na Kam na vysokú, portáli pre maturantov o výbere vysokej školy.';
+			}
+		}
 		if ( mb_strlen( $desc ) > 158 ) { $desc = rtrim( mb_substr( $desc, 0, 155 ), " ,.;:–-" ) . '…'; }
 		if ( $post_cfg['img'] ) { $img = $post_cfg['img']; }
 		$type  = 'article';

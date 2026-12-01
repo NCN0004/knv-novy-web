@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Kam na vysokú – nový web
  * Description: Nový dizajn kamnavysoku.sk (Roadshow 2026/27). Pri aktivácii vytvorí nové stránky ako KONCEPTY (verejne sa nič nezmení) a zobrazuje ich z HTML šablón v tomto plugine. Prehľad nájdete v Nástroje → Nový web KNV.
- * Version: 0.9.48
+ * Version: 0.9.49
  * Author: Národné kariérne centrum
  * Requires at least: 6.0
  * Requires PHP: 7.4
@@ -10,7 +10,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'KNV_VERSION', '0.9.48' );
+define( 'KNV_VERSION', '0.9.49' );
 define( 'KNV_MAIL', 'lucia@nakac.sk' );
 define( 'KNV_GFORM', 'https://docs.google.com/forms/d/e/1FAIpQLSdEnEkV_r_lhc0yhIEHDeDRpybGUetH_nlA_8z3FoB6tVuUaw/viewform' );
 define( 'KNV_DIR', plugin_dir_path( __FILE__ ) );
@@ -315,6 +315,21 @@ add_filter( 'rank_math/sitemap/entry', function ( $url, $type, $obj ) {
 	}
 	return $url;
 }, 10, 3 );
+
+/** Staré pohľady kalendára udalostí (/dni-otvorenych-dveri/mesiac/, /zoznam/, /dnes/…) vracali prázdnu stránku → 301 na nový kalendár DOD. */
+add_action( 'init', function () {
+	if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) || ! function_exists( 'knv_archive_old' ) || ! knv_archive_old() || ! knv_is_live() ) {
+		return;
+	}
+	if ( is_user_logged_in() && isset( $_GET['knv_archiv'] ) ) { // phpcs:ignore
+		return;
+	}
+	$path = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ), '/' ); // phpcs:ignore
+	if ( preg_match( '#^dni-otvorenych-dveri/(mesiac|zoznam|dnes|den|tyzden|mapa|fotka|zhrnutie|page)(/|$)#', $path ) ) {
+		wp_safe_redirect( home_url( '/dni-otvorenych-dveri/' ), 301 );
+		exit;
+	}
+}, 99 );
 
 /** Archív starých stránok: termíny DOD, profily VŠ a fakúlt, videá, staré archívy → 301 na nové stránky. */
 add_action( 'template_redirect', function () {
