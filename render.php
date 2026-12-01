@@ -37,15 +37,15 @@ $stops = array(
 	'Zastavka-Prievidza'  => array( 'code' => '26', 'date' => array( 2026, 11, 1 ) ),
 	'Zastavka-Bratislava' => array( 'code' => '29', 'date' => array( 2027, 0, 26 ) ),
 );
-$cd  = isset( $stops[ $key ] ) ? $stops[ $key ]['date'] : array( 2026, 11, 1 );
+$cd  = isset( $stops[ $key ] ) ? $stops[ $key ]['date'] : array( 2027, 0, 26 );
 $cfg = array(
 	'page'       => $key,
 	'fak'        => ! empty( $knv['fak'] ) ? (int) $knv['id'] : 0,
 	'ajax'       => admin_url( 'admin-ajax.php' ),
-	'zastavka'   => knv_link( 'Zastavka-Prievidza' ),
+	'zastavka'   => knv_link( 'Zastavka-Bratislava' ),
 	'vystavovat' => knv_link( 'Chcem-vystavovat' ),
-	'regForm'    => in_array( $key, array( 'Zastavka-Prievidza', 'Zastavka-Bratislava', 'Poradcovia' ), true ),
-	'stopCode'   => isset( $stops[ $key ] ) ? $stops[ $key ]['code'] : '26',
+	'regForm'    => in_array( $key, array( 'Zastavka-Bratislava', 'Poradcovia' ), true ),
+	'stopCode'   => isset( $stops[ $key ] ) ? $stops[ $key ]['code'] : '29',
 );
 
 $title_tag = '';
