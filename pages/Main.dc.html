@@ -81,13 +81,9 @@ a{color:#2B7F29}a:hover{color:#1F6A1E}
 <span style="display: inline-flex; align-items: center; gap: 8px; background: #F0F5EE; color: #1F6A1E; font-weight: 600; font-size: 14px; padding: 8px 14px; border-radius: 999px">Pre študentov stredných škôl</span>
 <h1 class="h1m" style="font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-size: 72px; line-height: 1.0; letter-spacing: -0.035em; font-weight: 800; margin: 24px 0 24px">Vysokú školu si nevyberaj <span style="color: #2B7F29; position: relative; white-space: nowrap">naslepo.<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -10px; width: 100%; height: 18px"><path d="M4 13 C 60 3, 115 19, 175 9 S 268 5, 296 11" stroke="#EA313A" stroke-width="6" fill="none" stroke-linecap="round"></path></svg></span></h1>
 <p style="font-size: 20px; line-height: 1.55; color: #4A4546; margin: 0 0 36px; max-width: 560px">Kam na vysokú Roadshow prichádza do 9 miest na Slovensku. Porozprávaj sa osobne so zástupcami vysokých škôl zo Slovenska, Česka aj zo zahraničia. Vstup je zadarmo.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#vystavy" style="background: #2B7F29; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px">Nájdi výstavu vo svojom meste
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<a href="#odbory" style="background: #FFFFFF; color: #393536; text-decoration: none; font-weight: 600; font-size: 17px; padding: 15px 26px; border-radius: 999px; border: 1.5px solid #CFCAC8">Neviem, čo študovať</a>
-</div>
+
 <div class="hide-m" style="display: flex; align-items: center; gap: 10px; margin-top: 30px; margin-left: 200px; font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #575152">
-<span style="transform: rotate(-3deg)">Vyber zastávku a zaregistruj sa – vstup je zadarmo</span>
+<span style="transform: rotate(-3deg)">Zaregistruj sa do Bratislavy – vstup je zadarmo</span>
 <svg aria-hidden="true" width="90" height="44" viewBox="0 0 90 44" fill="none" stroke="#575152" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 34 C 30 44, 62 36, 82 10"></path><path d="M70 10 L 83 8 L 82 22"></path></svg>
 </div>
 </div>
@@ -103,7 +99,7 @@ a{color:#2B7F29}a:hover{color:#1F6A1E}
 <span style="background: #D42A33; color: #FFFFFF; font-weight: 800; font-style: italic; font-size: 20px; padding: 6px 16px 7px; border-radius: 14px 9px 15px 8px; transform: rotate(-3deg); display: inline-block">Roadshow 2026/27</span>
 <span style="font-size: 13px; font-weight: 600; background: #D42A33; color: #FFFFFF; padding: 5px 12px; border-radius: 999px; transform: rotate(-3deg); font-style: italic">Zadarmo</span>
 </div>
-<label for="mesto" style="font-size: 14px; font-weight: 600; color: #575152; display: block; margin-bottom: 10px">Vyber si zastávku</label>
+<label for="mesto" style="font-size: 15px; font-weight: 600; line-height: 1.4; color: #575152; display: block; margin-bottom: 14px"><span style="font-family: Caveat, cursive; font-size: 26px; color: #1F6A1E; line-height: 1.1">Zaregistruj sa na výstavu v Bratislave</span><br>a dostávaj novinky aj na e-mail. Vstup je zadarmo.</label>
 <div id="mesto" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px">
 <sc-for list="{{cityChips}}" as="c" hint-placeholder-count="10">
 <sc-if value="{{c.isLink}}" hint-placeholder-val="{{ false }}"><a href="{{c.href}}" data-knv="hero-mesto" style="{{c.linkStyle}}">{{c.name}} →</a></sc-if><sc-if value="{{c.isBtn}}" hint-placeholder-val="{{ true }}"><button onClick="{{c.pick}}" style="{{c.chipStyle}}">{{c.name}}</button></sc-if>
@@ -486,7 +482,7 @@ class Component extends DCLogic {
         pick: function () { self.setState({ city: c.name }); },
         isLink: !!c.up, isBtn: !c.up,
         href: c.name === 'Prievidza' ? 'Zastavka-Prievidza.dc.html' : 'Zastavka-Bratislava.dc.html',
-        linkStyle: chipBase + 'display: inline-flex; align-items: center; gap: 6px; text-decoration: none; ' + (c.up ? 'background: #2B7F29; color: #FFFFFF; border: 1.5px solid #2B7F29; font-size: 16px; font-weight: 800; padding: 10px 18px; box-shadow: 3px 3px 0 #F2B705;' : (on ? 'background: #2B7F29; color: #FFFFFF; border: 1.5px solid #2B7F29;' : 'background: #FFFFFF; color: #2B7F29; border: 1.5px solid #2B7F29;')),
+        linkStyle: chipBase + 'display: inline-flex; align-items: center; gap: 6px; text-decoration: none; ' + (c.up ? 'background: #2B7F29; color: #FFFFFF; border: 1.5px solid #2B7F29; font-size: 22px; font-weight: 800; padding: 14px 26px; min-height: 58px; box-shadow: 4px 4px 0 #F2B705; flex-basis: 100%; justify-content: center;' : (on ? 'background: #2B7F29; color: #FFFFFF; border: 1.5px solid #2B7F29;' : 'background: #FFFFFF; color: #2B7F29; border: 1.5px solid #2B7F29;')),
         chipStyle: chipBase + (on ? 'background: #2B7F29; color: #FFFFFF; border: 1.5px solid #2B7F29;' : 'background: #FFFFFF; color: #393536; border: 1.5px solid #CFCAC8;')
       };
     });
