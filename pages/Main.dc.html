@@ -10,7 +10,9 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
-<style>h1,h2:not([style*="Caveat"]),h3:not([style*="Caveat"]){font-family:'Bricolage Grotesque','Plus Jakarta Sans',sans-serif;letter-spacing:-0.025em}</style>
+<style>h1,h2:not([style*="Caveat"]),h3:not([style*="Caveat"]){font-family:'Bricolage Grotesque','Plus Jakarta Sans',sans-serif;letter-spacing:-0.025em}
+@media (max-width:760px){.knv-next{padding:28px 22px 150px !important}.knv-next-t{font-size:56px !important}.knv-next svg{max-width:92% !important}.knv-next-k{font-size:24px !important;padding-right:84px}.knv-next > span[aria-hidden]{width:92px !important;height:92px !important;font-size:15px !important;right:16px !important;top:16px !important}}
+</style>
 <style>[style*="Caveat"]:not(.nocap)::first-letter{text-transform:uppercase}</style>
 <style>
 body{margin:0;background:#F6F5F3}
@@ -170,6 +172,18 @@ a{color:#2B7F29}a:hover{color:#1F6A1E}
 </div>
 <a href="https://kamnavysoku.sk/clanky/ake-otazky-sa-urcite-spytajte-na-vystave-kam-na-vysoku-na-toto-nesmiete-zabudnut/" style="font-weight: 600; text-decoration: none">Ako sa pripraviť na výstavu →</a>
 </div>
+<!-- NAJBLIŽŠIA ZASTÁVKA -->
+<a class="lift knv-next" href="Zastavka-Bratislava.dc.html" style="position: relative; overflow: hidden; display: block; text-decoration: none; color: #FFFFFF; background: #1F6A1E; border-radius: 28px; padding: 40px 44px; margin-bottom: 20px; box-shadow: 10px 10px 0 #CFE7CB">
+<svg aria-hidden="true" viewBox="0 0 120 70" style="position: absolute; right: -10px; bottom: -6px; width: 560px; max-width: 62%; height: auto; pointer-events: none; opacity: 0.95"><path d="M2 56 C 18 46, 56 44, 74 54 M20 48 V30 H62 V48 M20 30 V20 H28 V30 M54 30 V20 H62 V30 M20 20 V16 H28 V20 M54 20 V16 H62 V20 M36 48 V40 H46 V48 M66 58 H118 M104 58 V30 M96 30 H112 L108 24 H100 Z M104 58 L84 58 M104 44 L82 58 M104 50 L118 58 M2 66 H118" fill="none" stroke="#7CC777" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span aria-hidden="true" style="position: absolute; right: 36px; top: 30px; width: 118px; height: 118px; border-radius: 999px; background: #F2B705; color: #393536; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 19px; line-height: 1.15; transform: rotate(8deg); box-shadow: 0 10px 20px -10px rgba(0,0,0,0.45)">Vstup<br>zadarmo</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<span style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap"><span class="knv-next-k" style="font-family: Caveat, cursive; font-size: 30px; font-weight: 700; color: #F9DE8A; line-height: 1">Zastávka 9 · najbližšia výstava</span><span style="font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px; background: #D42A33; color: #FFFFFF">Čoskoro</span></span>
+<span class="knv-next-t" style="font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-size: 84px; font-weight: 800; letter-spacing: -0.045em; line-height: 0.95">Bratislava</span>
+<span style="font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -0.02em"><span style="color: #F9DE8A">utorok 26. januára 2027</span></span>
+<span style="font-size: 18px; line-height: 1.5; color: #E4F1E2">Športová hala Domu športu, Junácka 8 · 9:00 – 12:30<br>Univerzity a fakulty na jednom mieste, pre študentov stredných škôl.</span>
+<span style="margin-top: 12px; display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; background: #FFFFFF; color: #1F6A1E; font-weight: 800; font-size: 18px; padding: 15px 24px; border-radius: 16px">Registrácia na výstavu →</span>
+</span>
+</a>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 16px">
 <sc-for list="{{cities}}" as="c" hint-placeholder-count="10">
 <a class="lift" href="{{c.href}}" style="{{c.cardStyle}}">
@@ -488,7 +502,7 @@ class Component extends DCLogic {
       'Bratislava': 'M2 56 C 18 46, 56 44, 74 54 M20 48 V30 H62 V48 M20 30 V20 H28 V30 M54 30 V20 H62 V30 M20 20 V16 H28 V20 M54 20 V16 H62 V20 M36 48 V40 H46 V48 M66 58 H118 M104 58 V30 M96 30 H112 L108 24 H100 Z M104 58 L84 58 M104 44 L82 58 M104 50 L118 58 M2 66 H118'
     };
     var VF = {"Trenčín": "Vysledky-Trencin.dc.html", "Žilina": "Vysledky-Zilina.dc.html", "Trnava": "Vysledky-Trnava.dc.html", "Banská Bystrica": "Vysledky-Banska-Bystrica.dc.html", "Poprad": "Vysledky-Poprad.dc.html", "Prešov": "Vysledky-Presov.dc.html", "Košice": "Vysledky-Kosice.dc.html", "Prievidza": "Zastavka-Prievidza.dc.html"};
-    var cities = cityData.map(function (c, i) {
+    var cities = cityData.filter(function (c) { return !c.up; }).map(function (c, i) {
       return {
         stop: 'zastávka ' + (i + 1),
         href: c.up ? (c.name === 'Prievidza' ? 'Zastavka-Prievidza.dc.html' : 'Zastavka-Bratislava.dc.html') : VF[c.name],
