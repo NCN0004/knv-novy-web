@@ -1,6 +1,6 @@
 {
  "popis": "Termíny DOD z Google formulára (tabuľka 1z45PL9cayoiNAYSp0uPMrbsKRXD7zgE4pZXVeLtGfVo, hárok 'Odpovede z formulára 1'). Kalendár /dni-otvorenych-dveri/ ich pridá k pevným termínom. Dopĺňa Claude každé ráno.",
- "posledna_kontrola": "2026-11-27",
+ "posledna_kontrola": "2026-12-05",
  "spracovane_riadky": [
   "28.10.2026 9:24:13",
   "3.11.2026 12:30:34",
@@ -30,7 +30,8 @@
   "18.11.2026 20:14:25",
   "23.11.2026 13:16:49",
   "24.11.2026 13:54:29",
-  "26.11.2026 15:44:36"
+  "26.11.2026 15:44:36",
+  "4.12.2026 8:32:03"
  ],
  "vynechane": [
   {
@@ -764,6 +765,17 @@
     ]
    ],
    "src": "26.11.2026 15:44:36"
+  },
+  {
+   "date": "2027-02-04",
+   "uni": "Vysoká škola bezpečnostného manažérstva v Košiciach",
+   "cc": "SK",
+   "facs": [
+    [
+     "Celouniverzitné DOD"
+    ]
+   ],
+   "src": "4.12.2026 8:32:03"
   }
  ]
 }
