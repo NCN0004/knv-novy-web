@@ -73,7 +73,6 @@ input,select{font-family:inherit}
 <div style="flex: 1 1 560px; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
 <span style="background: #D42A33; color: #FFFFFF; font-weight: 800; font-style: italic; font-size: 20px; padding: 6px 16px 7px; border-radius: 14px 9px 15px 8px; transform: rotate(-3deg); display: inline-block">Roadshow 2026/27</span>
-<span style="font-family: Caveat, cursive; font-size: 30px; font-weight: 700; color: #C8232C">Zastávka 9 z 9</span>
 </div>
 <h1 class="h1m" style="font-size: 96px; line-height: 1; letter-spacing: -0.04em; font-weight: 800; margin: 22px 0 10px; position: relative; display: inline-block">Bratislava<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none" style="position: absolute; left: 4px; bottom: -8px; width: 96%; height: 18px"><path d="M4 13 C 60 3, 115 19, 175 9 S 268 5, 296 11" stroke="#45B541" stroke-width="6" fill="none" stroke-linecap="round"></path></svg></h1>
 <p style="font-size: 24px; font-weight: 700; margin: 22px 0 28px">utorok 26. januára 2027</p>
@@ -83,7 +82,7 @@ input,select{font-family:inherit}
 <span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1.5px solid #CFCAC8; border-radius: 999px; padding: 9px 16px; font-weight: 600; font-size: 15px">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>9:00 – 12:30</span>
 <span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1.5px solid #CFCAC8; border-radius: 999px; padding: 9px 16px; font-weight: 600; font-size: 15px">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Dom športu</span>
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Dom športu, vedľa OC VIVO!</span>
 <span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1.5px solid #CFCAC8; border-radius: 999px; padding: 9px 16px; font-weight: 600; font-size: 15px">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"></path><path d="M6 12v5c3 2 9 2 12 0v-5"></path></svg>študenti stredných škôl</span>
 <span style="display: inline-flex; align-items: center; gap: 8px; background: #F0F5EE; border: 1.5px solid #B5D3B2; border-radius: 999px; padding: 9px 16px; font-weight: 700; font-size: 15px; color: #1F6A1E">Vstup zadarmo</span>
@@ -110,35 +109,35 @@ input,select{font-family:inherit}
 <span style="font-family: Caveat, cursive; font-size: 19px; font-weight: 700; line-height: 1">Vstup</span>
 <span style="font-size: 16px; font-weight: 800; line-height: 1; letter-spacing: -0.01em">ZADARMO</span>
 </div>
-<form onSubmit="{{submit}}" style="background: #FFFFFF; border: 2px solid #2B7F29; border-radius: 28px; padding: 32px; box-shadow: 10px 10px 0 #CFE7CB; display: flex; flex-direction: column; gap: 16px">
-<h2 style="font-size: 26px; font-weight: 800; margin: 0 0 4px; text-align: right">Registrácia na výstavu</h2>
-<p style="font-size: 14px; line-height: 1.5; color: #4A4546; background: #F0F5EE; border-radius: 12px; padding: 10px 14px; margin: 0">Registrácia je dobrovoľná a vstup na výstavu je zadarmo aj bez nej. Ak sa zaregistruješ, pripomenieme ti blížiacu sa výstavu.</p>
+<form onSubmit="{{submit}}" style="background: #FFFFFF; border: 2px solid #2B7F29; border-radius: 28px; padding: 22px 24px; box-shadow: 10px 10px 0 #CFE7CB; display: flex; flex-direction: column; gap: 10px">
+<h2 style="font-size: 22px; font-weight: 800; margin: 0; text-align: right">Registrácia na výstavu</h2>
+<p style="font-size: 14px; line-height: 1.5; color: #4A4546; background: #F0F5EE; border-radius: 12px; padding: 8px 12px; margin: 0">Registrácia je dobrovoľná, vstup je zadarmo aj bez nej. Pripomenieme ti termín výstavy.</p>
 <div role="group" aria-label="Kto sa registruje" style="display: flex; background: #F6F5F3; border-radius: 14px; padding: 4px; gap: 4px">
 <button type="button" onClick="{{pickStudent}}" style="{{tabStudent}}">Prídem sám / s kamošmi</button>
 <button type="button" onClick="{{pickTrieda}}" style="{{tabTrieda}}">Prihlasujem triedu</button>
 </div>
 
 <sc-if value="{{isStudent}}" hint-placeholder-val="{{ true }}">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="r-meno" style="font-size: 14px; font-weight: 600">Meno a priezvisko</label><input id="r-meno" type="text" autocomplete="name" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="r-email" style="font-size: 14px; font-weight: 600">E-mail (sem príde potvrdenie)</label><input id="r-email" type="email" autocomplete="email" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 9px">
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="r-meno" style="font-size: 14px; font-weight: 600">Meno a priezvisko</label><input id="r-meno" type="text" autocomplete="name" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="r-email" style="font-size: 14px; font-weight: 600">E-mail (sem príde potvrdenie)</label><input id="r-email" type="email" autocomplete="email" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
 <div class="stackm" style="display: flex; gap: 12px">
-<div style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 6px"><label for="r-skola" style="font-size: 14px; font-weight: 600">Stredná škola</label><input id="r-skola" type="text" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px"><label for="r-rocnik" style="font-size: 14px; font-weight: 600">Ročník</label><select id="r-rocnik" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option>3.</option><option>4.</option><option>iný</option></select></div>
+<div style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 3px"><label for="r-skola" style="font-size: 14px; font-weight: 600">Stredná škola</label><input id="r-skola" type="text" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 3px"><label for="r-rocnik" style="font-size: 14px; font-weight: 600">Ročník</label><select id="r-rocnik" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option>3.</option><option>4.</option><option>iný</option></select></div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="r-spolu" style="font-size: 14px; font-weight: 600">Prídem</label><select id="r-spolu" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option value="1">sám / sama</option><option value="2">so 1 ďalšou osobou (+1)</option><option value="3">s 2 ďalšími osobami (+2)</option><option value="4">s 3 a viac osobami (+3)</option></select><span style="font-size: 13px; color: #575152">Spolužiaci, kamaráti aj rodičia sú vítaní, vstup je zadarmo.</span></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="r-spolu" style="font-size: 14px; font-weight: 600">Prídem</label><select id="r-spolu" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option value="1">sám / sama</option><option value="2">so 1 ďalšou osobou (+1)</option><option value="3">s 2 ďalšími osobami (+2)</option><option value="4">s 3 a viac osobami (+3)</option></select><span style="font-size: 13px; color: #575152">Spolužiaci, kamaráti aj rodičia sú vítaní, vstup je zadarmo.</span></div>
 </div>
 </sc-if>
 
 <sc-if value="{{isTrieda}}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="t-skola" style="font-size: 14px; font-weight: 600">Názov a mesto školy</label><input id="t-skola" type="text" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="t-ucitel" style="font-size: 14px; font-weight: 600">Meno učiteľa / poradcu</label><input id="t-ucitel" type="text" autocomplete="name" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="t-email" style="font-size: 14px; font-weight: 600">E-mail</label><input id="t-email" type="email" autocomplete="email" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="t-tried" style="font-size: 14px; font-weight: 600">Počet tried</label><select id="t-tried" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option value="1">1 trieda</option><option value="2">2 triedy</option><option value="3">3 triedy</option><option value="4">4 triedy</option><option value="5+">5 a viac tried</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 9px">
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="t-skola" style="font-size: 14px; font-weight: 600">Názov a mesto školy</label><input id="t-skola" type="text" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="t-ucitel" style="font-size: 14px; font-weight: 600">Meno učiteľa / poradcu</label><input id="t-ucitel" type="text" autocomplete="name" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="t-email" style="font-size: 14px; font-weight: 600">E-mail</label><input id="t-email" type="email" autocomplete="email" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><label for="t-tried" style="font-size: 14px; font-weight: 600">Počet tried</label><select id="t-tried" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 10px; font-size: 16px; background: #FFFFFF"><option value="1">1 trieda</option><option value="2">2 triedy</option><option value="3">3 triedy</option><option value="4">4 triedy</option><option value="5+">5 a viac tried</option></select></div>
 <div class="stackm" style="display: flex; gap: 12px">
-<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 6px"><label for="t-pocet" style="font-size: 14px; font-weight: 600">Počet žiakov spolu</label><input id="t-pocet" type="number" min="1" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
-<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 6px"><label for="t-prichod" style="font-size: 14px; font-weight: 600">Príchod okolo</label><input id="t-prichod" type="time" style="height: 50px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 3px"><label for="t-pocet" style="font-size: 14px; font-weight: 600">Počet žiakov spolu</label><input id="t-pocet" type="number" min="1" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
+<div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 3px"><label for="t-prichod" style="font-size: 14px; font-weight: 600">Príchod okolo</label><input id="t-prichod" type="time" style="height: 42px; border: 1.5px solid #CFCAC8; border-radius: 12px; padding: 0 14px; font-size: 16px"></div>
 </div>
 </div>
 </sc-if>
@@ -146,7 +145,7 @@ input,select{font-family:inherit}
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #4A4546; line-height: 1.45; cursor: pointer"><input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #2B7F29; flex: none">Chcem dostávať termíny DOD a ďalších zastávok Roadshow</label>
 
 <sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
-<button type="submit" style="height: 56px; border: none; background: #2B7F29; color: #FFFFFF; font-weight: 700; font-size: 17px; border-radius: 14px; cursor: pointer">{{submitLabel}}</button>
+<button type="submit" style="height: 50px; border: none; background: #2B7F29; color: #FFFFFF; font-weight: 700; font-size: 17px; border-radius: 14px; cursor: pointer">{{submitLabel}}</button>
 </sc-if>
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
 <div role="status" style="background: #F0F5EE; border: 1.5px solid #B5D3B2; border-radius: 14px; padding: 16px; display: flex; gap: 12px; align-items: center">
@@ -154,7 +153,7 @@ input,select{font-family:inherit}
 <span style="font-weight: 700">Hotovo! Potvrdenie registrácie ti príde e-mailom.</span>
 </div>
 </sc-if>
-<span style="font-size: 13px; color: #575152">Registrácia nie je povinná, ale pomôže nám pri vyhodnotení podujatia. Vstup je zadarmo. <a href="Ochrana-udajov.dc.html">Ochrana osobných údajov</a></span>
+<span style="font-size: 13px; color: #575152"><a href="Ochrana-udajov.dc.html">Ochrana osobných údajov</a></span>
 </form>
 </div>
 
@@ -175,7 +174,7 @@ input,select{font-family:inherit}
 <div class="lift" style="background: #FDF0F0; border: 1px solid #F5DADB; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 52px; height: 52px; border-radius: 15px; background: #FFFFFF; border: 2px solid #393536; box-shadow: 3px 3px 0 #393536; display: flex; align-items: center; justify-content: center; transform: rotate(5deg)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#393536" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></span>
 <span style="font-size: 21px; font-weight: 800">Testovanie a poradenstvo</span>
-<span style="font-size: 15px; color: #4A4546; line-height: 1.55">Test profesijnej orientácie s CPP, priestor pre študentov Univerzity Komenského a online dialóg so zahraničnými univerzitami.</span>
+<span style="font-size: 15px; color: #4A4546; line-height: 1.55">Test profesijnej orientácie s CPP a online dialóg so zahraničnými univerzitami.</span>
 </div>
 <div class="lift" style="background: #F6F2EA; border: 1px solid #E9E1D2; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 52px; height: 52px; border-radius: 15px; background: #FFFFFF; border: 2px solid #393536; box-shadow: 3px 3px 0 #393536; display: flex; align-items: center; justify-content: center; transform: rotate(-4deg)"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#393536" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg></span>
@@ -337,7 +336,11 @@ input,select{font-family:inherit}
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Junácka+8+Bratislava" target="_blank" rel="noopener" style="position: absolute; left: 14px; bottom: 12px; font-size: 14px; font-weight: 700; color: #1F6A1E; background: #FFFFFF; border: 1.5px solid #B5D3B2; border-radius: 999px; padding: 6px 12px; text-decoration: none">Otvoriť v Google Mapách →</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px; font-size: 16px">
-<span><strong>Adresa:</strong> Športová hala Domu športu, Junácka 8, Bratislava</span>
+<span><strong>Adresa:</strong> Športová hala Domu športu, Junácka 8, Bratislava – vedľa OC VIVO!</span>
+<span><strong>Električkou z centra:</strong> linka 4, vystúp na zastávke <em>MiÚ Nové Mesto (Vivo)</em>. Odtiaľ je to pár minút pešo.</span>
+<span><strong>Z hlavnej železničnej stanice:</strong> linka 61 (smer Letisko), vystúp na zastávke <em>Bajkalská (Športová hala Pasienky)</em>.</span>
+<span><strong>Z autobusovej stanice Nivy:</strong> linka 50, vystúp na zastávke <em>MiÚ Nové Mesto (Vivo)</em>.</span>
+<span style="font-size: 14px; color: #575152">Aktuálne spojenia si over na <a href="https://imhd.sk/ba" target="_blank" rel="noopener" style="color: #1F6A1E; font-weight: 700">imhd.sk</a>.</span>
 </div>
 </div>
 
@@ -418,7 +421,7 @@ input,select{font-family:inherit}
 <span style="font-family: Caveat, cursive; font-size: 24px; font-weight: 700; color: #2B7F29; line-height: 1; transform: rotate(-2deg); align-self: flex-start">Sleduj nás, nič nezmeškáš</span>
 <div style="display: flex; gap: 8px"><a href="https://www.instagram.com/kamnavysoku/" target="_blank" rel="noopener" aria-label="Instagram" style="width: 42px; height: 42px; border-radius: 14px; background: #FFFFFF; border: 1.5px solid #B5D3B2; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17.5 6.5h.01"></path></svg></a><a href="https://www.facebook.com/kamnavysoku/" target="_blank" rel="noopener" aria-label="Facebook" style="width: 42px; height: 42px; border-radius: 14px; background: #FFFFFF; border: 1.5px solid #B5D3B2; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2B7F29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></div>
 </div>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><span style="color: #393536; font-weight: 800; font-size: 16px">Pre študentov</span><a href="Roadshow-pas.dc.html" style="color: #4A4546; text-decoration: none">Roadshow a Roadshow pas</a><a href="DOD.dc.html" style="color: #4A4546; text-decoration: none">Dni otvorených dverí</a><a href="Co-studovat.dc.html" style="color: #4A4546; text-decoration: none">Čo študovať</a><a href="Zahranicie.dc.html" style="color: #4A4546; text-decoration: none">Štúdium v zahraničí</a><a href="Mesta.dc.html" style="color: #4A4546; text-decoration: none">Študentské mestá</a><a href="Stipendia.dc.html" style="color: #4A4546; text-decoration: none">Štipendiá</a><a href="Slovnik.dc.html" style="color: #4A4546; text-decoration: none">Slovník vysokoškoláka</a><a href="Alternativy.dc.html" style="color: #4A4546; text-decoration: none">Nechcem hneď na vysokú</a><a href="Rady.dc.html" style="color: #4A4546; text-decoration: none">Rady a videá</a><a href="https://www.jobspot.sk/" style="color: #4A4546; text-decoration: none">Hľadáš prácu? JobSpoT →</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><span style="color: #393536; font-weight: 800; font-size: 16px">Pre študentov</span><a href="DOD.dc.html" style="color: #4A4546; text-decoration: none">Dni otvorených dverí</a><a href="Co-studovat.dc.html" style="color: #4A4546; text-decoration: none">Čo študovať</a><a href="Zahranicie.dc.html" style="color: #4A4546; text-decoration: none">Štúdium v zahraničí</a><a href="Mesta.dc.html" style="color: #4A4546; text-decoration: none">Študentské mestá</a><a href="Stipendia.dc.html" style="color: #4A4546; text-decoration: none">Štipendiá</a><a href="Slovnik.dc.html" style="color: #4A4546; text-decoration: none">Slovník vysokoškoláka</a><a href="Alternativy.dc.html" style="color: #4A4546; text-decoration: none">Nechcem hneď na vysokú</a><a href="Rady.dc.html" style="color: #4A4546; text-decoration: none">Rady a videá</a><a href="https://www.jobspot.sk/" style="color: #4A4546; text-decoration: none">Hľadáš prácu? JobSpoT →</a></div>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><span style="color: #393536; font-weight: 800; font-size: 16px">Pre školy a partnerov</span><a href="Poradcovia.dc.html" style="color: #4A4546; text-decoration: none">Výchovní poradcovia</a><a href="Rodicia.dc.html" style="color: #4A4546; text-decoration: none">Pre rodičov</a><a href="Vystavovatelia.dc.html" style="color: #4A4546; text-decoration: none">Všetci vystavovatelia</a><a href="Chcem-vystavovat.dc.html" style="color: #4A4546; text-decoration: none">Chcem byť vystavovateľ</a><a href="Casopis.dc.html" style="color: #4A4546; text-decoration: none">Časopis Kam po strednej</a><a href="Kontakt.dc.html" style="color: #4A4546; text-decoration: none">Kontakt</a></div>
 <div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
 <span style="color: #393536; font-weight: 800; font-size: 16px">Pre vystavovateľov</span>
@@ -471,9 +474,7 @@ class Component extends DCLogic {
     var program = [
       { time: '9:00', title: 'Otvorenie Roadshow, stánky sa otvárajú', where: 'celý priestor', dot: '#45B541' },
       { time: 'počas dňa', title: 'Testovanie profesijnej orientácie s Centrom poradenstva a prevencie (CPP)', where: 'stánok CPP', dot: '#D42A33' },
-      { time: 'počas dňa', title: 'Priestor pre študentov – Univerzita Komenského', where: 'kariérové poradenstvo UK, otázky k štúdiu', dot: '#D42A33' },
       { time: 'počas dňa', title: 'Online dialóg so zahraničnými univerzitami', where: 'priamy rozhovor so školami zo zahraničia', dot: '#D42A33' },
-      { time: 'počas dňa', title: 'Roadshow pas – zbieraj pečiatky zo stánkov', where: 'všetky stánky', dot: '#D42A33' },
       { time: '12:30', title: 'Koniec zastávky', where: 'vidíme sa o rok', dot: '#45B541' }
     ];
 
@@ -497,7 +498,7 @@ class Component extends DCLogic {
     });
 
     var G = {
-      vs: { title: 'Vysoké školy a fakulty', note: 'pýtaj sa priamo študentov', tint: '#F0F5EE', ink: '#1F6A1E', line: '#DDE8DA', link: 'Termíny DOD →', noteBg: '#F6F5F3', accent: '#45B541' },
+      vs: { title: 'Vysoké školy a fakulty', note: '', tint: '#F0F5EE', ink: '#1F6A1E', line: '#DDE8DA', link: 'Termíny DOD →', noteBg: '#F6F5F3', accent: '#45B541' },
       abroad: { title: 'Štúdium v zahraničí', note: 'zastupujú univerzity z celého sveta', tint: '#F6F2EA', ink: '#5E4A1F', line: '#E9E1D2', link: 'Bezplatná konzultácia →', noteBg: '#FBF8F2', accent: '#C9A45C' },
       other: { title: 'Ďalšie inštitúcie', note: 'firmy a ďalšie organizácie', tint: '#FDF0F0', ink: '#A8222A', line: '#F5DADB', link: 'Viac info →', noteBg: '#FEF6F6', accent: '#EA313A' }
     };

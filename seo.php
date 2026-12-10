@@ -307,7 +307,7 @@ add_action( 'init', function () {
 		$o .= '- ' . $e['city'] . ': ' . wp_date( 'j. n. Y', strtotime( $e['start'] ) ) . ', 9:00 – 12:30, ' . $e['place'] . ', ' . $e['street'] . ', ' . $e['city'] . '. Vstup zadarmo, pre 3. a 4. ročník SŠ. Registrácia: ' . knv_canonical( array( 'key' => $k, 'id' => 0 ) ) . "\n";
 	}
 	$groups = array(
-		'Pre študentov'              => array( 'Main', 'Co-studovat', 'DOD', 'Zahranicie', 'Alternativy', 'Mesta', 'Kalkulacka', 'Stipendia', 'Slovnik', 'Moj-plan', 'Kviz', 'Roadshow-pas', 'Rady' ),
+		'Pre študentov'              => array( 'Main', 'Co-studovat', 'DOD', 'Zahranicie', 'Alternativy', 'Mesta', 'Kalkulacka', 'Stipendia', 'Slovnik', 'Moj-plan', 'Kviz', 'Rady' ),
 		'Smery štúdia'               => array_values( array_filter( array_keys( $m ), function ( $k ) { return 0 === strpos( $k, 'Smer-' ); } ) ),
 		'Pre školy, rodičov a vysoké školy' => array( 'Poradcovia', 'Rodicia', 'Chcem-vystavovat', 'Vystavovatelia', 'Casopis', 'Kontakt' ),
 	);
