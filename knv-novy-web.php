@@ -10,7 +10,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'KNV_VERSION', '0.9.74' );
+define( 'KNV_VERSION', '0.9.75' );
 define( 'KNV_MAIL', 'lucia@nakac.sk' );
 define( 'KNV_GFORM', 'https://docs.google.com/forms/d/e/1FAIpQLSdEnEkV_r_lhc0yhIEHDeDRpybGUetH_nlA_8z3FoB6tVuUaw/viewform' );
 define( 'KNV_DIR', plugin_dir_path( __FILE__ ) );
