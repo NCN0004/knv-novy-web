@@ -1,6 +1,6 @@
 {
  "popis": "Termíny DOD z Google formulára (tabuľka 1z45PL9cayoiNAYSp0uPMrbsKRXD7zgE4pZXVeLtGfVo, hárok 'Odpovede z formulára 1'). Kalendár /dni-otvorenych-dveri/ ich pridá k pevným termínom. Dopĺňa Claude každé ráno.",
- "posledna_kontrola": "2026-12-05",
+ "posledna_kontrola": "2026-12-12",
  "spracovane_riadky": [
   "28.10.2026 9:24:13",
   "3.11.2026 12:30:34",
@@ -31,7 +31,8 @@
   "23.11.2026 13:16:49",
   "24.11.2026 13:54:29",
   "26.11.2026 15:44:36",
-  "4.12.2026 8:32:03"
+  "4.12.2026 8:32:03",
+  "11.12.2026 14:24:24"
  ],
  "vynechane": [
   {
@@ -776,6 +777,81 @@
     ]
    ],
    "src": "4.12.2026 8:32:03"
+  },
+  {
+   "date": "2027-01-15",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Fakulta restaurování"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
+  },
+  {
+   "date": "2027-01-16",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Dopravní fakulta Jana Pernera"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
+  },
+  {
+   "date": "2027-01-22",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Fakulta chemicko-technologická"
+    ],
+    [
+     "Fakulta filozofická"
+    ],
+    [
+     "Fakulta elektrotechniky a informatiky"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
+  },
+  {
+   "date": "2027-01-23",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Fakulta zdravotnických studií"
+    ],
+    [
+     "Fakulta chemicko-technologická"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
+  },
+  {
+   "date": "2027-01-29",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Dopravní fakulta Jana Pernera"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
+  },
+  {
+   "date": "2027-02-06",
+   "uni": "Univerzita Pardubice",
+   "cc": "CZ",
+   "facs": [
+    [
+     "Fakulta ekonomicko-správní"
+    ]
+   ],
+   "src": "11.12.2026 14:24:24"
   }
  ]
 }
