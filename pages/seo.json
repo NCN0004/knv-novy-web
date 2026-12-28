@@ -31,7 +31,7 @@
    },
    {
     "q": "Musím sa registrovať?",
-    "a": "Nemusíš, ak prídeš sám. Kľudne aj bez učiteľa. S lístkom ti však pošleme pripomienku aj zoznam vystavovateľov."
+    "a": "Nemusíš, ak prídeš sám. Kľudne aj bez učiteľa. Po registrácii ti však pošleme pripomienku aj zoznam vystavovateľov."
    },
    {
     "q": "Môžem prísť s rodičmi?",
@@ -62,7 +62,7 @@
    },
    {
     "q": "Musím sa registrovať?",
-    "a": "Nemusíš, ak prídeš sám. Kľudne aj bez učiteľa. S lístkom ti však pošleme pripomienku aj zoznam vystavovateľov."
+    "a": "Nemusíš, ak prídeš sám. Kľudne aj bez učiteľa. Po registrácii ti však pošleme pripomienku aj zoznam vystavovateľov."
    },
    {
     "q": "Môžem prísť s rodičmi?",
@@ -118,8 +118,8 @@
   "sub": "14 smerov štúdia · prijímačky · uplatnenie"
  },
  "DOD": {
-  "t": "DOD vysoké školy 2026 – kalendár dní otvorených dverí",
-  "d": "DOD vysoké školy 2026: termíny dní otvorených dverí vysokých škôl a fakúlt na Slovensku aj v Česku na jednom mieste. Filter podľa mesta a mesiaca.",
+  "t": "DOD 2027 – dni otvorených dverí vysokých škôl, január a február | Kam na vysokú",
+  "d": "Dni otvorených dverí vysokých škôl 2027: termíny DOD slovenských a českých univerzít a fakúlt na jednom mieste. Kalendár na január a február 2027 aj na stiahnutie v PDF.",
   "k": [
    "DOD vysoké školy 2026",
    "dni otvorených dverí vysoké školy",
@@ -388,8 +388,8 @@
   "crumb": "Co-studovat"
  },
  "Smer-Medicina": {
-  "t": "Medicína a zdravotníctvo – čo študovať, prijímačky, uplatnenie",
-  "d": "Chceš študovať medicínu a zdravotníctvo? Čo sa naučíš, aké sú prijímačky, kde študovať na Slovensku a aké je uplatnenie. Prehľad pre maturantov.",
+  "t": "Medicína – kde študovať: 19 fakúlt na Slovensku a v Česku | Kam na vysokú",
+  "d": "Kde študovať medicínu: všeobecné a zubné lekárstvo, farmácia, ošetrovateľstvo, fyzioterapia. 19 fakúlt na Slovensku a v Česku na jednom mieste, prijímačky a uplatnenie.",
   "k": [
    "štúdium medicíny",
    "lekárska fakulta prijímačky",
