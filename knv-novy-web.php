@@ -10,7 +10,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'KNV_VERSION', '0.9.78' );
+define( 'KNV_VERSION', '0.9.79' );
 define( 'KNV_MAIL', 'lucia@nakac.sk' );
 define( 'KNV_GFORM', 'https://docs.google.com/forms/d/e/1FAIpQLSdEnEkV_r_lhc0yhIEHDeDRpybGUetH_nlA_8z3FoB6tVuUaw/viewform' );
 define( 'KNV_DIR', plugin_dir_path( __FILE__ ) );
@@ -82,6 +82,11 @@ function knv_link( $key ) {
  * „Pýtaj sa študenta“ je dočasne vypnuté (zatiaľ nemáme ambasádorov, ktorí by odpovedali).
  * Návštevníka presmeruje na úvod; administrátor stránku vidí. Zapnutie: update_option( 'knv_pytaj_on', 1 ).
  */
+// Google nesmie prechádzať šablónové odkazy typu {{nearUrl}} (pred vykreslením stránky ich vidí v surovom HTML).
+add_filter( 'robots_txt', function ( $output ) {
+	return rtrim( $output ) . "\nDisallow: /*{{\nDisallow: /*%7B%7B\n";
+}, 99 );
+
 add_action( 'template_redirect', function () {
 	if ( get_option( 'knv_pytaj_on' ) || ! is_page() || current_user_can( 'edit_pages' ) ) { return; }
 	$ids = get_option( 'knv_page_ids', array() );
